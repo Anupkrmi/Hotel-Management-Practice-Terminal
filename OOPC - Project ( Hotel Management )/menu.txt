@@ -1,0 +1,11 @@
+# Code|Name|Price|Stock
+101|Margherita Pizza|250.00|4
+102|Veg Burger|120.00|12
+103|Pasta Alfredo|180.50|7
+104|French Fries|90.00|11
+105|Cold Coffee|110.00|13
+106|Chocolate Shake|130.00|9
+107|Paneer Tikka|220.00|9
+108|Garlic Bread|100.00|4
+109|Choco-Dip|85.00|17
+110|Shawarma|125.00|11
