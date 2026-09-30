@@ -196,3 +196,6 @@ To demonstrate practical implementation of Object-Oriented Programming concepts 
 This project combines OOP principles, file handling, formatted terminal interaction, and role-based system design into a practical management application.
 
 It demonstrates how object-oriented concepts can be applied to solve real-world problems using structured and maintainable C++ code.
+
+
+#Author - Anup Kumar Mishra
